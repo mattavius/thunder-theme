@@ -1,0 +1,5 @@
+{
+  "name": "thunder-storm",
+  "owner": { "name": "thunder-storm" },
+  "plugins": [{ "name": "thunder-storm", "source": "./" }]
+}
